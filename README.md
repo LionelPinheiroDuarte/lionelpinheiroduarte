@@ -1,27 +1,29 @@
-# Hey there! 👋 I'm Lionel 
+# Hi, I'm Lionel
 
-I build and automate — infrastructure, pipelines, tooling, and workflows.
+I build apps that are useful to me.
 
-**What I work with**
- - CI/CD & automation — GitHub Actions, Docker, Terraform
- - Cloud & infra — AWS (EC2, VPC), Linux, Bash
- - Languages — Python
- - Monitoring — Prometheus, Grafana
+**I am looking for a DevOps role**, ideally around mobile app delivery: CI/CD, builds and store releases.
 
-**🔧 Tools I love**
-- Git & GitHub
-- Claude Code
-- Terminal
+[Portfolio](https://lionelpinheiroduarte.com/en/home) · [LinkedIn](https://www.linkedin.com/in/lionel-pinheiro/)
 
-**Current focus**
- Deploying a real app across VM → Docker → Kubernetes to learn
- infra and pipeline work hands-on.
+## My apps
 
-## 🚀 What I'm up to
+Both are in closed beta on Google Play, and BaPix is also in public beta on TestFlight. Their code is private; the links explain how they are built and released.
 
-- 📚 **Currently learning**: Terraform, GitHub Actions, Prometheus, Grafana
-- 🎯 **2026 Goals**:
-  - [ ] **Terraform Associate** certification
-  - [ ] **LPI Linux Essentials** certification
-  - [ ] **GitHub Actions** certification
-- ☁️ **Cloud focus**: AWS
+- **[BaPix](https://bapix.fr)**: track your physical progress with hands-free photo sessions, entirely on your phone. [How I built it](https://lionelpinheiroduarte.com/en/project/bapix/)
+- **[Vocab](https://vocab.lionelpinheiroduarte.com)**: keep the French words you discover, and review them offline. [How I built it](https://lionelpinheiroduarte.com/en/project/vocab/)
+
+## Infrastructure and tooling
+
+- **[hub](https://lionelpinheiroduarte.com/en/project/hub/)** (private code): the FastAPI backend of my apps, in production, with one-command deployment and a daily check from outside
+- **[toolbox](https://github.com/LionelPinheiroDuarte/toolbox)**: my command-line tool, in Python, for dev servers, repos, backups and machine setup
+- **[infra-lab](https://github.com/LionelPinheiroDuarte/infra-lab)**: a learning project that deploys one Go app in three ways. The VM phase is done, Docker is in progress, Kubernetes comes next
+- **[agents](https://github.com/LionelPinheiroDuarte/agents)**: the Claude Code agents I use to write specs, tests and reviews
+
+## What I work with
+
+- **Delivery**: GitHub Actions, EAS Build / Submit / Update, Docker
+- **Infrastructure**: Terraform, AWS (EC2, VPC), Ansible, Linux
+- **Monitoring**: Sentry, Prometheus
+- **Code**: Python (FastAPI, Click), TypeScript (React Native, Expo), Bash
+- **Testing**: pytest, Jest, Maestro, Playwright
