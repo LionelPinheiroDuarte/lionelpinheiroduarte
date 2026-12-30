@@ -10,7 +10,7 @@ I build apps that are useful to me.
 
 Both are in closed beta on Google Play, and BaPix is also in public beta on TestFlight. Their code is private; the links explain how they are built and released.
 
-- **[BaPix](https://bapix.fr)**: track your physical progress with hands-free photo sessions, entirely on your phone. [How I built it](https://lionelpinheiroduarte.com/en/project/bapix/)
+- **[BaPix](https://bapix.fr)**: track your physical progress, entirely on your phone. [How I built it](https://lionelpinheiroduarte.com/en/project/bapix/)
 - **[Vocab](https://vocab.lionelpinheiroduarte.com)**: keep the French words you discover, and review them offline. [How I built it](https://lionelpinheiroduarte.com/en/project/vocab/)
 
 ## Infrastructure and tooling
